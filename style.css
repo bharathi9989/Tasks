@@ -1,0 +1,11 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f5e8ba;
+}
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  color: crimson;
+}
